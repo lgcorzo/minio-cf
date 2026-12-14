@@ -24,3 +24,6 @@ parts/
 prime/
 snap/.snapcraft/
 stage/
+.code-review-graph/
+graphify-out/
+*.log
