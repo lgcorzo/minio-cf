@@ -14,7 +14,7 @@ Maintained fork of [minio/minio-cf](https://github.com/minio/minio-cf) (archived
 ## 🛡️ Dark Gravity Factory: Technological Sovereignty & Security Rationale
 
 ### 1. Architectural Role in Dark Gravity
-In the **Dark Gravity Autonomous CA/CD Software Factory (V7.2 / V7.3)**, Deployment templates and automation for sovereign S3 storage infrastructure in distributed enterprise cloud topologies.
+In the **Dark Gravity Autonomous CA/CD Software Factory**, Deployment templates and automation for sovereign S3 storage infrastructure in distributed enterprise cloud topologies.
 
 ### 2. Supply-Chain Sovereignty & Independent Maintenance
 - **Insulation from Upstream License Closures:** When upstream open-source projects close distributions or alter licensing terms, Dark Gravity maintains **semantic mirrors and patched forks** to reduce dependency on upstream commercial distribution shifts.
